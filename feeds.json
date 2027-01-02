@@ -1,0 +1,222 @@
+{
+ "generated": "2027-01-02T09:53:43+00:00",
+ "feeds": {
+  "textil": {
+   "items": [],
+   "updated": null,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ntv": {
+   "items": [
+    {
+     "title": "USA und Israel greifen an: Explosionen in Teheran, Maschhad und Isfahan",
+     "link": "https://www.n-tv.de/politik/Explosionen-in-Teheran-Maschhad-und-Isfahan-id31694424.html",
+     "summary": "Am Abend kommen Trump und sein nationales Sicherheitsteam zusammen. Kurz darauf kommt es in drei iranischen Großstädten zu Explosionen. Washington will Teheran zurück an den Verhandlungstisch zwingen.",
+     "image": "https://www.n-tv.de/img/31694516/1798861605/Img_4_3/250/epi_1129022334_REUTERSFOTO_2027-01-02T012000Z 1798743879 RC20KPAO81CW RTRMADP 3 IRAN-CRISIS-USA.JPG_Attempted intercepti.jpg",
+     "date": "2027-01-02T09:30:00+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Alarm auch auf Zypern: Iran übt Vergeltung und nimmt US-Ziele ins Visier",
+     "link": "https://www.n-tv.de/politik/Iran-uebt-Vergeltung-und-nimmt-US-Ziele-ins-Visier-id31694799.html",
+     "summary": "Zum Jahresbeginn eskaliert die Lage im Iran erneut und das bekommen auch die Nachbarstaaten deutlich zu spüren. Der Iran nimmt unter anderem US-Militärstützpunkte und Botschaften ins Visier, nahezu überall ist die Luftabwehr aktiv. Auch das EU-Land Zypern muss reagieren.",
+     "image": "https://www.n-tv.de/img/31694884/1798884284/Img_4_3/250/2027-01-02T085938Z_519923847_RC28KPAQ1I25_RTRMADP_3_IRAN-CRISIS-IRAQ.jpg",
+     "date": "2027-01-02T10:35:26+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Einsatz kann lange andauern: Trump: \"50-Prozent-Wahrscheinlichkeit\", dass Chamenei tot ist",
+     "link": "https://www.n-tv.de/politik/Trump-50-Prozent-Wahrscheinlichkeit-dass-Chamenei-tot-ist-id31694561.html",
+     "summary": "Die USA und Israel töten einen Berater Chameneis. Auch das geistliche Oberhaupt des Iran könnte nicht mehr am Leben sein. Doch bislang gibt es dafür keine Bestätigung.",
+     "image": "https://www.n-tv.de/img/31694940/1798886287/Img_4_3/250/639147916.jpg",
+     "date": "2027-01-02T04:51:19+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Direkt nach Angriffen auf Kuba: Warum eskaliert Trump den Iran-Krieg gerade jetzt?",
+     "link": "https://www.n-tv.de/politik/Warum-eskaliert-Trump-den-Iran-Krieg-gerade-jetzt-id31694648.html",
+     "summary": "Der erste Jahrestag des US-israelischen Kriegs im Iran nähert sich, ein diplomatischer Durchbruch scheint allerdings nicht in Sicht. Innenpolitisch steht Trump unter Druck - was auch einer der Gründe für die neueste Offensive sein könnte.",
+     "image": "https://www.n-tv.de/img/31694665/1798872266/Img_4_3/250/640762282.jpg",
+     "date": "2027-01-02T07:05:45+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Trump ausspioniert?: US-Geheimdienste werfen Iran Mordpläne und Waffenbau vor",
+     "link": "https://www.n-tv.de/politik/US-Geheimdienste-werfen-Iran-Mordplaene-und-Waffenbau-vor-id31694836.html",
+     "summary": "US-Geheimdienstvertreter haben eine Erklärung für die neue Angriffswelle gegen den Iran: Demnach verfolgt Teheran Attentatspläne und treibt die Produktion gefährlicher Waffen voran. Ein hochrangiger US-Demokrat erhebt Zweifel an den Vorwürfen.",
+     "image": "https://www.n-tv.de/img/31694840/1798882392/Img_4_3/250/image.jpg",
+     "date": "2027-01-02T10:49:31+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe",
+     "link": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html",
+     "summary": "Spekulationen über bevorstehende Angriffe der USA und Israels treiben die Ölpreise in die Höhe. Dann kommt es tatsächlich zu Attacken auf das Land und die Verteuerung nimmt weiter zu. Gegenschläge Teherans könnten die Lage verschärfen. Die USA schützen zudem wohl keine Schiffe mehr in der Straße …",
+     "image": "https://www.n-tv.de/img/31694668/1798872713/Img_4_3/250/AFP__20261125__D8LR8CN__v3__HighRes__IraqIranUsOilWar.jpg",
+     "date": "2027-01-02T07:08:17+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "\"Zweckfreies Bomben\": Experten: Trump hat im Iran-Krieg weiter keine Strategie",
+     "link": "https://www.n-tv.de/politik/Experten-Trump-hat-im-Iran-Krieg-weiter-keine-Strategie-id31694709.html",
+     "summary": "Die USA und Israel nehmen erneut Führungspersönlichkeiten des iranischen Regimes mit ihren Angriffen ins Visier. Ob Teheran das jedoch zum Einlenken bewegen wird, ist äußerst ungewiss.",
+     "image": "https://www.n-tv.de/img/31694725/1798875838/Img_4_3/250/AFP__20270102__E3TQ9B8__v2__HighRes__IsraelIranUsWar.jpg",
+     "date": "2027-01-02T08:04:45+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Wegen neuer Angriffe auf Iran: US-Demokraten wollen Amtsenthebung Trumps beantragen",
+     "link": "https://www.n-tv.de/politik/US-Demokraten-wollen-Amtsenthebung-Donald-Trumps-beantragen-id31694460.html",
+     "summary": "Donald Trump lässt den Krieg mit dem Iran wieder aufflammen. In der Nacht fliegen die Raketen quer durch den Nahen Osten. Den US-Demokraten wird das zu viel, zwei von ihnen streben ein Amtsenthebungsverfahren an.",
+     "image": "https://www.n-tv.de/img/31694459/1798853802/Img_4_3/250/GettyImages-2308754735.jpg",
+     "date": "2027-01-02T01:54:50+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "8200 Kilogramm Sprengstoff: USA haben \"Mutter aller Bomben\" im Iran eingesetzt",
+     "link": "https://www.n-tv.de/politik/USA-haben-Mutter-aller-Bomben-im-Iran-eingesetzt-id31694504.html",
+     "summary": "Bei den nächtlichen Angriffen auf den Iran soll auch ein spezielles Geschoss eingesetzt worden sein. Medien berichten, das US-Militär habe MOAB gezündet - die \"Mutter aller Bomben\". Sie verursacht enorme Schäden.",
+     "image": "https://www.n-tv.de/img/31694501/1798858514/Img_4_3/250/89855059.jpg",
+     "date": "2027-01-02T03:14:43+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Auswirkungen der Iran-Angriffe: Dubai und Irak sperren Luftraum - Flüge fallen aus",
+     "link": "https://www.n-tv.de/politik/Dubai-und-Irak-sperren-Luftraum-Fluege-fallen-aus-id31694703.html",
+     "summary": "Die USA und Israel greifen den Iran erneut an - das trifft auch die umliegenden Staaten. In Dubai stirbt ein Mensch und auch der Irak und Saudi-Arabien melden Angriffe. Durch Luftraumsperrungen kommt es am wichtigen Flughafendrehkreuz Dubai zu Ausfällen und Verspätungen.",
+     "image": "https://www.n-tv.de/img/31694724/1798875829/Img_4_3/250/641044030.jpg",
+     "date": "2027-01-02T08:08:02+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Tankstellen zocken nicht ab?: Schwarz-Rot räumt ein: Spritpreisdeckel wird nichts bringen",
+     "link": "https://www.n-tv.de/wirtschaft/Schwarz-Rot-raeumt-ein-Spritpreisdeckel-wird-nichts-bringen-id31694199.html",
+     "summary": "Der neue Spritpreisdeckel ist noch gar nicht in Kraft, aber schon jetzt ist offenbar klar: Für günstiges Benzin und Diesel wird er nicht sorgen. Das räumen die Fraktionsvize von Union und SPD in einem Interview ein. Es gleicht einem Sinneswandel.",
+     "image": "https://www.n-tv.de/img/31694258/1798829195/Img_4_3/250/641858761.jpg",
+     "date": "2027-01-02T01:19:53+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "\"Keinen Gefallen getan\": Adidas-Boss macht dem DFB Vorwürfe",
+     "link": "https://www.n-tv.de/sport/fussball/Adidas-Boss-macht-dem-DFB-Vorwuerfe-id31694859.html",
+     "summary": "Die deutsche Fußball-Nationalmannschaft läuft künftig in Nike auf, die große Ära von Adidas ist vorbei. Der Chef des Konzerns aus Herzogenaurach macht dem DFB nun Vorwürfe. Es geht um die Art und Weise - und um Jamal Musiala.",
+     "image": "https://www.n-tv.de/img/31526347/1794498099/Img_4_3/250/imago1085820592h (1).jpg",
+     "date": "2027-01-02T10:11:09+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "\"Ich dachte, ich sterbe\": Trainer erlebt bei Neujahrsspringen Horror-Moment",
+     "link": "https://www.n-tv.de/sport/Wintersport/Trainer-erlebt-bei-Neujahrsspringen-Horror-Moment-id31694959.html",
+     "summary": "Das Neujahrsspringen der Vierschanzentournee wird vom Wind heftig durcheinandergewirbelt und schließlich abgebrochen. Der norwegische Trainer berichtet von einer kritischen Situation am Rande der Schanze.",
+     "image": "https://www.n-tv.de/img/31694952/1798886562/Img_4_3/250/641435842.jpg",
+     "date": "2027-01-02T10:43:06+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "Was ändert sich 2027 …: … bei der Rente?",
+     "link": "https://www.n-tv.de/ratgeber/Das-aendert-sich-2027-bei-der-Rente-id31611011.html",
+     "summary": "Die Zukunft bleibt ungewiss. So viel ist sicher. Abgesehen davon stehen auch im neuen Jahr viele Neuerungen und Gesetze an. Diese Änderungen bei der Rente werden dann wichtig.",
+     "image": "https://www.n-tv.de/img/2862343/1638061754/Img_4_3/250/image.jpg",
+     "date": "2027-01-02T06:15:21+01:00",
+     "traffic": ""
+    },
+    {
+     "title": "\"Wir geben das Land auf\": Ex-Heeresinspekteur hält Personalziele von Pistorius ohne Wehrpflicht für unerreichbar",
+     "link": "https://www.n-tv.de/politik/Ex-Heeresinspekteur-haelt-Personalziele-von-Pistorius-ohne-Wehrpflicht-fuer-unerreichbar-id31694452.html",
+     "summary": "Pistorius rechnet mit 460.000 neuen Soldaten und Reservisten bis 2035. Der frühere Heeresinspekteur Mais sieht diese Zahl kritisch. Er wirft dem Verteidigungsminister zudem vor, nach dem \"Prinzip Hoffnung\" zu agieren.",
+     "image": "https://www.n-tv.de/img/31694453/1798852260/Img_4_3/250/imago0842422484h.jpg",
+     "date": "2027-01-02T05:30:00+01:00",
+     "traffic": ""
+    }
+   ],
+   "updated": "2027-01-02T09:53:43+00:00",
+   "error": null
+  },
+  "trends": {
+   "items": [
+    {
+     "title": "horst lichter überfall",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMgw1BaQhgTCq4iuohX-jsHhsqy2BJGfHFWCfRmfo3jVU2hw-Au_yihM_xO-E",
+     "date": "2027-01-02T01:10:00-08:00",
+     "traffic": "2000+"
+    },
+    {
+     "title": "usa israel iran krieg dubai",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXOSkIjftkqGJroORkJPCkVXSR7QoixUNaWabQeJPrNodHcjQJE5BwDPP5dkQ",
+     "date": "2027-01-02T01:10:00-08:00",
+     "traffic": "2000+"
+    },
+    {
+     "title": "fc schalke 04",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFxm4MicDT9iXlJopSJh4Gwt8NiLLMSd0lN4EcRmyAMFggl7X2c_yzci3aiEM",
+     "date": "2027-01-02T01:10:00-08:00",
+     "traffic": "2000+"
+    },
+    {
+     "title": "saïd el mala",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStnJ295sfHidIq4FHiemPimIynatiSnqo-lq8YP6927XF0WBe3YXSM3PnXgjY",
+     "date": "2027-01-02T01:30:00-08:00",
+     "traffic": "1000+"
+    },
+    {
+     "title": "fc liverpool",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkk95BkwzL9zagelD3cez-GRlJRPKa2XoK1afz01u12lDOxTrOqRcITnWtCEc",
+     "date": "2027-01-02T01:30:00-08:00",
+     "traffic": "500+"
+    },
+    {
+     "title": "goslarsche zeitung",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTswHUIfYkAv7jNd4o66ZncHS1kjdatjrVQxw0pAYDeK2bMlUq5leOkhuz0eTU",
+     "date": "2027-01-02T01:30:00-08:00",
+     "traffic": "200+"
+    },
+    {
+     "title": "lörrach",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfhACYE8JZxEk7l6PLsKx5r4AZMShGT3H5DF_HMbb9lLIU7JhYM7EndZpGlJE",
+     "date": "2027-01-02T01:30:00-08:00",
+     "traffic": "200+"
+    },
+    {
+     "title": "max moerstedt",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRahkPcWfkLUfo4Ui5EaGO65YrjQWAWNbesIF0KT0NnaPnhmso3KOooNkaOcOU",
+     "date": "2027-01-02T01:10:00-08:00",
+     "traffic": "200+"
+    },
+    {
+     "title": "the rookie",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgRrARM871Su2Z2eajhwAtI2_TpvaXUoo9YzwlHwFoo7UnWEGHQ9LvvnmS91U",
+     "date": "2027-01-02T01:00:00-08:00",
+     "traffic": "200+"
+    },
+    {
+     "title": "checker tobi",
+     "link": "https://trends.google.com/trending/rss?geo=DE",
+     "summary": "",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt56i58jSrrXBBu7LRXEwmK3tOTjQ2VhY1uF-UTd5SM8F3tQPxOZKpD0Z6HmI",
+     "date": "2027-01-02T01:40:00-08:00",
+     "traffic": "100+"
+    }
+   ],
+   "updated": "2027-01-02T09:53:43+00:00",
+   "error": null
+  }
+ }
+}
